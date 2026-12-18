@@ -1,0 +1,10 @@
+[resnet50 | seed 42] parameters 23.5M
+Epoch 1/8  loss=0.1670  val_acc=0.9771  val_auc=0.9949  t=29s
+Epoch 2/8  loss=0.0728  val_acc=0.9771  val_auc=0.9966  t=57s
+Epoch 3/8  loss=0.0559  val_acc=0.9676  val_auc=0.9976  t=85s
+Epoch 4/8  loss=0.0419  val_acc=0.9618  val_auc=0.9969  t=112s
+Epoch 5/8  loss=0.0267  val_acc=0.9695  val_auc=0.9973  t=140s
+Epoch 6/8  loss=0.0489  val_acc=0.9637  val_auc=0.9979  t=168s
+Epoch 7/8  loss=0.0222  val_acc=0.9771  val_auc=0.9980  t=195s
+Epoch 8/8  loss=0.0231  val_acc=0.9714  val_auc=0.9979  t=223s
+TEST  acc=0.9663  auc=0.9962  f1=0.9737  sens=0.9949  spec=0.9188

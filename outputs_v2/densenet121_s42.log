@@ -1,0 +1,10 @@
+[densenet121 | seed 42] parameters 7.0M
+Epoch 1/8  loss=0.1262  val_acc=0.9313  val_auc=0.9960  t=33s
+Epoch 2/8  loss=0.0716  val_acc=0.9676  val_auc=0.9979  t=65s
+Epoch 3/8  loss=0.0629  val_acc=0.9847  val_auc=0.9987  t=97s
+Epoch 4/8  loss=0.0448  val_acc=0.9618  val_auc=0.9986  t=129s
+Epoch 5/8  loss=0.0252  val_acc=0.9809  val_auc=0.9982  t=160s
+Epoch 6/8  loss=0.0163  val_acc=0.9790  val_auc=0.9986  t=192s
+Epoch 7/8  loss=0.0158  val_acc=0.9847  val_auc=0.9988  t=224s
+Epoch 8/8  loss=0.0123  val_acc=0.9828  val_auc=0.9988  t=256s
+TEST  acc=0.9679  auc=0.9950  f1=0.9748  sens=0.9923  spec=0.9274

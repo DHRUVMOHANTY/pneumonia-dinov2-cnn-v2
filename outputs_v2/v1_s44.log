@@ -1,0 +1,11 @@
+[v1 | seed 44] device=cuda  train=4708 val=524 test=624
+trainable parameters: 22.71M of 22.71M
+Epoch  1/8  loss=0.3910  val_acc=0.7805  val_auc=0.9703  t=26s  *saved
+Epoch  2/8  loss=0.1344  val_acc=0.8626  val_auc=0.9885  t=76s  *saved
+Epoch  3/8  loss=0.0956  val_acc=0.9065  val_auc=0.9935  t=126s  *saved
+Epoch  4/8  loss=0.0789  val_acc=0.9160  val_auc=0.9948  t=177s  *saved
+Epoch  5/8  loss=0.0583  val_acc=0.9160  val_auc=0.9948  t=227s  *saved
+Epoch  6/8  loss=0.0547  val_acc=0.9294  val_auc=0.9954  t=277s  *saved
+Epoch  7/8  loss=0.0481  val_acc=0.9466  val_auc=0.9963  t=327s  *saved
+Epoch  8/8  loss=0.0501  val_acc=0.9447  val_auc=0.9969  t=377s  *saved
+TEST  acc=0.9663  auc=0.9938  f1=0.9733  sens=0.9821  spec=0.9402  ece=0.0173  [TN 220 FP 14 FN 7 TP 383]

@@ -1,0 +1,9 @@
+torch==2.7.0
+torchvision==0.22.0
+numpy==1.26.4
+opencv-python<4.12
+scikit-learn==1.6.1
+scipy==1.13.1
+pandas==2.2.3
+matplotlib==3.9.4
+notebook

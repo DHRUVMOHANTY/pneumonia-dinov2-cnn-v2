@@ -1,0 +1,33 @@
+[v1 | seed 42] device=cuda  train=4708 val=524 test=624
+trainable parameters: 22.71M of 22.71M
+Epoch  1/30  loss=0.3802  val_acc=0.7901  val_auc=0.9667  t=26s  *saved
+Epoch  2/30  loss=0.2369  val_acc=0.7977  val_auc=0.9730  t=52s  *saved
+Epoch  3/30  loss=0.1945  val_acc=0.8168  val_auc=0.9764  t=77s  *saved
+Epoch  4/30  loss=0.1749  val_acc=0.8721  val_auc=0.9786  t=103s  *saved
+Epoch  5/30  loss=0.1572  val_acc=0.8779  val_auc=0.9800  t=128s  *saved
+Epoch  6/30  loss=0.1084  val_acc=0.8760  val_auc=0.9881  t=179s  *saved
+Epoch  7/30  loss=0.0888  val_acc=0.9084  val_auc=0.9920  t=229s  *saved
+Epoch  8/30  loss=0.0601  val_acc=0.9237  val_auc=0.9936  t=279s  *saved
+Epoch  9/30  loss=0.0631  val_acc=0.9370  val_auc=0.9945  t=329s  *saved
+Epoch 10/30  loss=0.0541  val_acc=0.9485  val_auc=0.9957  t=380s  *saved
+Epoch 11/30  loss=0.0455  val_acc=0.9599  val_auc=0.9963  t=430s  *saved
+Epoch 12/30  loss=0.0345  val_acc=0.9504  val_auc=0.9967  t=480s  *saved
+Epoch 13/30  loss=0.0509  val_acc=0.9580  val_auc=0.9968  t=530s  *saved
+Epoch 14/30  loss=0.0321  val_acc=0.9561  val_auc=0.9977  t=580s  *saved
+Epoch 15/30  loss=0.0351  val_acc=0.9618  val_auc=0.9978  t=630s  *saved
+Epoch 16/30  loss=0.0304  val_acc=0.9580  val_auc=0.9980  t=681s  *saved
+Epoch 17/30  loss=0.0298  val_acc=0.9599  val_auc=0.9981  t=731s  *saved
+Epoch 18/30  loss=0.0292  val_acc=0.9599  val_auc=0.9984  t=781s  *saved
+Epoch 19/30  loss=0.0246  val_acc=0.9695  val_auc=0.9983  t=831s
+Epoch 20/30  loss=0.0279  val_acc=0.9618  val_auc=0.9984  t=881s  *saved
+Epoch 21/30  loss=0.0262  val_acc=0.9637  val_auc=0.9985  t=931s  *saved
+Epoch 22/30  loss=0.0141  val_acc=0.9618  val_auc=0.9984  t=981s
+Epoch 23/30  loss=0.0180  val_acc=0.9618  val_auc=0.9983  t=1032s
+Epoch 24/30  loss=0.0222  val_acc=0.9695  val_auc=0.9984  t=1082s
+Epoch 25/30  loss=0.0195  val_acc=0.9714  val_auc=0.9985  t=1132s  *saved
+Epoch 26/30  loss=0.0235  val_acc=0.9656  val_auc=0.9986  t=1182s  *saved
+Epoch 27/30  loss=0.0148  val_acc=0.9676  val_auc=0.9985  t=1232s
+Epoch 28/30  loss=0.0135  val_acc=0.9656  val_auc=0.9986  t=1282s  *saved
+Epoch 29/30  loss=0.0136  val_acc=0.9676  val_auc=0.9986  t=1332s
+Epoch 30/30  loss=0.0134  val_acc=0.9599  val_auc=0.9986  t=1382s
+TEST  acc=0.9696  auc=0.9950  f1=0.9760  sens=0.9923  spec=0.9316  ece=0.0254  [TN 218 FP 16 FN 3 TP 387]
